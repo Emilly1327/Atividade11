@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calendar {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header button {
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header button:hover {
+    background: #341f97;
+}
+
+.weekdays,
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.weekdays div {
+    font-weight: bold;
+    color: #555;
+}
+
+.days div {
+    padding: 10px;
+    border-radius: 8px;
+    margin: 2px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.days div:hover {
+    background: #dfe6e9;
+}
+
+.today {
+    background: #55efc4;
+    color: #2d3436;
+    font-weight: bold;
+}
+
+.inactive {
+    color: #ccc;
+}
